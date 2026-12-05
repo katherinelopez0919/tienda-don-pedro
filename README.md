@@ -36,3 +36,10 @@ python src/main.py
 ## Autor
 
 Katherine Lopez - https://github.com/katherinelopez0919
+
+------------------------
+
+## Domicilios
+
+Horario: lunes a sábado, 8:00 a.m. a 6:00 p.m.
+Barrio: La Esperanza
